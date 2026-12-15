@@ -2,13 +2,14 @@
 
 import os
 
+MAX_CHARS = 200
 ENTRY = 'My dog threw up on my shirt, waited while I changed, then threw up on the clean one. A two-act tragedy, and I was the stage.'
 
 
 def entry_text() -> str:
     text = " ".join(ENTRY.split()).strip()
     assert "\n" not in text
-    assert 1 <= len(text) <= 200, len(text)
+    assert 1 <= len(text) <= MAX_CHARS, len(text)
     return text
 
 
